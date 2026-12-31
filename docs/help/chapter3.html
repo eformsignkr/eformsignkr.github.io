@@ -336,12 +336,16 @@
 </div></blockquote>
 </li>
 <li><p><strong>임시 저장</strong> 버튼을 클릭하면 초안으로 저장되며, 처리할 문서함에서 확인할 수 있습니다.</p></li>
-<li><p><strong>문서 작성 시작하기</strong>를 클릭한 시점부터 과금 대상 문서 수에 카운트됩니다.</p></li>
+<li><p><strong>문서 작성 시작하기</strong>를 클릭한 후 처음 <strong>임시 저장</strong> 또는 <strong>전송</strong>을 클릭하면 문서가 생성되어 문서함에 보관되며, 이때 문서 1건이 차감됩니다.</p></li>
 </ul>
 </div>
 <ol class="arabic simple" start="9">
 <li><p>문서를 작성한 후 <strong>전송</strong> 버튼을 클릭하면 수신자에게 문서가 전송됩니다.</p></li>
 </ol>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>원하는 날짜와 시간에 문서를 전송하려면 상단의 <strong>더보기</strong> &gt; <strong>전송 예약</strong>을 클릭합니다. 자세한 내용은 <a class="reference external" href="#schedulesend">전송 예약하는 방법</a>을 참고해 주세요.</p>
+</div>
 <section id="recipient-settings">
 <span id="id3"></span><h3>수신자 지정하기<a class="headerlink" href="#recipient-settings" title="Link to this heading"></a></h3>
 <p><strong>폼 디자인하기</strong> 단계에서 문서에 참여할 참여자, 즉 문서의 수신자를 추가하고 각 수신자별 입력항목을 설정하였습니다.</p>
@@ -696,6 +700,25 @@
 </a>
 </figure>
 </div>
+<div class="admonition tip" id="schedulesend">
+<p class="admonition-title">Tip</p>
+<p><strong>전송 예약하는 방법</strong></p>
+<p>원하는 날짜와 시간에 문서를 전송하려면 <strong>전송</strong> 대신 화면 상단의 <strong>더보기 &gt; 전송 예약</strong>을 클릭합니다. 요청받은 문서를 처리해 다음 단계로 보낼 때도 같은 방법으로 예약할 수 있습니다.</p>
+<ol class="arabic simple">
+<li><p><strong>전송 예약</strong> 팝업에서 전송할 날짜와 시간을 설정한 후 <strong>다음</strong>을 클릭합니다.</p></li>
+<li><p>수신자 정보와 메시지를 확인한 후 <strong>전송 예약</strong>을 클릭합니다.</p></li>
+<li><p>설정한 시간이 되면 문서가 자동으로 전송됩니다.</p></li>
+</ol>
+<figure class="align-default">
+<a class="reference internal image-reference" href="../_images/schedule-send-menu.png"><img alt="전송 예약 팝업" src="../_images/schedule-send-menu.png" style="width: 700px;" />
+</a>
+</figure>
+<ul class="simple">
+<li><p>전송 예약은 현재 시간 기준 10분 이후부터 설정할 수 있으며, 문서 전송 기한이 있으면 기한 이전으로만 설정할 수 있습니다.</p></li>
+<li><p>통합결재, 인증서 기반 전자서명, 전송 전 본인확인이 설정된 단계에서는 전송 예약을 할 수 없습니다. 대면 서명 문서는 대면 서명 진행자만 예약할 수 있습니다.</p></li>
+<li><p>예약한 문서는 <strong>처리할 문서함</strong>에서 확인할 수 있으며, 예약한 본인만 예약 변경, 예약 취소, 수신자 설정을 할 수 있습니다.</p></li>
+</ul>
+</div>
 </section>
 <section id="bulksend">
 <span id="id9"></span><h2>문서 대량 전송하기<a class="headerlink" href="#bulksend" title="Link to this heading"></a></h2>
@@ -746,7 +769,7 @@
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p><strong>예약 전송</strong> 클릭 시 뜨는 문서 전송 예약 팝업에서 문서를 전송할 날짜 및 시간을 선택합니다.
-예약 전송은 현재 시간 기준으로 10분 후 부터 가능합니다.</p>
+예약 전송은 현재 시간 기준으로 10분 후부터 가능합니다.</p>
 <figure class="align-default">
 <a class="reference internal image-reference" href="../_images/bulksend-schedule.png"><img alt="일괄작성 예약전송" src="../_images/bulksend-schedule.png" style="width: 400px;" />
 </a>
